@@ -26,6 +26,7 @@ User Application Monitoring
 Broadcast Notifications
 AI Conversation Logs
 Administrative Controls
+
 🤖 AI Features
 Local AI Inference using Ollama
 Qwen 2.5 / Llama Models Support
@@ -34,6 +35,7 @@ Eligibility Analysis
 Personalized Scheme Recommendations
 Fallback Keyword-Based Recommendation Engine
 Offline AI Support
+
 🛠️ Technology Stack
 Technology	Purpose
 Streamlit	Frontend UI
@@ -42,6 +44,7 @@ SQLite	Database
 SQLAlchemy	ORM
 Ollama	Local LLM Runtime
 Python	Core Programming Language
+
 📂 Project Structure
 AI-Government-Scheme-Assistant/
 │
@@ -67,6 +70,7 @@ Applications
 Chat Logs
 Notifications
 Saved Schemes
+
 🔒 Security Features
 PBKDF2-HMAC-SHA256 Password Hashing
 Random Salt Generation
@@ -74,6 +78,7 @@ Authentication Tokens
 Role-Based Access Control (RBAC)
 Protected Admin Endpoints
 Secure Password Verification
+
 ⚙️ Installation
 1. Clone Repository
 git clone https://github.com/your-username/AI-Government-Scheme-Assistant.git
@@ -87,12 +92,16 @@ venv\Scripts\activate
 Linux/Mac:
 
 source venv/bin/activate
+
 4. Install Dependencies
 pip install -r requirements.txt
+
 5. Start FastAPI Backend
 uvicorn main:app --reload
+
 6. Start Streamlit Frontend
 streamlit run app.py
+
 🌐 Access Application
 Frontend:
 
@@ -118,6 +127,7 @@ Admin Dashboard
 Analytics
 Broadcast System
 AI Logs
+
 🎓 Academic Information
 Project Title: AI Government Scheme Assistant
 
@@ -135,6 +145,7 @@ Aadhaar-Based Verification
 SMS & Email Notifications
 PostgreSQL Migration
 Advanced AI Recommendation Engine
+
 📜 Disclaimer
 This project is developed for academic and educational purposes. Government scheme information should always be verified through official government portals before making decisions or submitting applications.
 
